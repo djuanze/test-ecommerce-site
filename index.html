@@ -9,67 +9,68 @@
 <body>
     <header>
         <nav>
-            <a href="index.html" class="logo">TestShop</a>
-            <ul>
-                <li><a href="products.html">Products</a></li>
-                <li><a href="cart.html">Cart (<span id="cart-count">0</span>)</a></li>
-                <li><a href="login.html" id="auth-link">Login</a></li>
-            </ul>
+            <div class="logo">🛍️ TestShop</div>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="products.html">Products</a>
+                <a href="cart.html">Cart (<span id="cart-count">0</span>)</a>
+                <a href="login.html" id="auth-link">Login</a>
+            </div>
         </nav>
     </header>
 
     <main>
-        <section id="hero">
+        <section class="hero">
             <h1>Welcome to TestShop</h1>
-            <p>Your one-stop shop for amazing test products!</p>
-            <a href="products.html" class="button">Shop Now</a>
+            <p>Your demo e-commerce site for test automation practice</p>
+            <a href="products.html" class="btn btn-primary">Shop Now</a>
         </section>
 
-        <section id="features">
-            <h2>Why Choose TestShop?</h2>
-            <div class="features-grid">
+        <section class="features">
+            <h2>Perfect for Testing</h2>
+            <div class="feature-grid">
                 <div class="feature">
-                    <h3>🚀 Fast Delivery</h3>
-                    <p>Get your test products delivered instantly!</p>
+                    <h3>🔐 Login & Signup</h3>
+                    <p>Test authentication flows</p>
                 </div>
                 <div class="feature">
-                    <h3>💯 Quality Guaranteed</h3>
-                    <p>All our test products are thoroughly validated.</p>
+                    <h3>🛒 Shopping Cart</h3>
+                    <p>Add products and checkout</p>
                 </div>
                 <div class="feature">
-                    <h3>🔒 Secure Testing</h3>
-                    <p>Safe and secure test environment for automation.</p>
+                    <h3>📦 Product Catalog</h3>
+                    <p>Browse and search items</p>
+                </div>
+                <div class="feature">
+                    <h3>✅ Form Validation</h3>
+                    <p>Test input validation</p>
                 </div>
             </div>
         </section>
 
-        <section id="test-info">
-            <h2>🧪 Test Automation Ready</h2>
-            <p>This site is specifically designed for test automation practice:</p>
-            <ul>
-                <li>✅ Complete e-commerce workflow</li>
-                <li>✅ Login/Signup functionality</li>
-                <li>✅ Product search and filtering</li>
-                <li>✅ Shopping cart management</li>
-                <li>✅ Checkout process</li>
-                <li>✅ Mobile responsive design</li>
-            </ul>
-            <div class="test-links">
-                <a href="login.html" class="button">Test Login</a>
-                <a href="signup.html" class="button">Test Signup</a>
-                <a href="products.html" class="button">Browse Products</a>
+        <section class="test-users">
+            <h2>Test Accounts</h2>
+            <div class="credentials">
+                <div class="credential-box">
+                    <h4>Standard User</h4>
+                    <p><strong>Email:</strong> test@testshop.com</p>
+                    <p><strong>Password:</strong> Test123!</p>
+                </div>
+                <div class="credential-box">
+                    <h4>Admin User</h4>
+                    <p><strong>Email:</strong> admin@testshop.com</p>
+                    <p><strong>Password:</strong> Admin123!</p>
+                </div>
             </div>
         </section>
     </main>
 
     <footer>
-        <p>&copy; 2025 TestShop - Demo Site for Test Automation</p>
-        <p>Built for QA Engineers and Test Automation Practitioners</p>
+        <p>&copy; 2025 TestShop - Demo Site for Test Automation Practice</p>
+        <p>Created by Reymart Juance</p>
     </footer>
 
     <script src="script.js"></script>
-    <script src="auth.js"></script>
-    <script src="products.js"></script>
-    <script src="cart.js"></script>
 </body>
 </html>
+
